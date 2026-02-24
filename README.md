@@ -18,11 +18,16 @@ Players test their memory and speed by matching card pairs while competing for t
 
 ## 🚀 Features
 
-✅ Smooth card flip animations
+✅ Smooth card flip animations   
+
 ✅ Multiple difficulty levels
+
 ✅ Real-time leaderboard system
+
 ✅ Backend-driven game configuration
+
 ✅ Mobile & Desktop compatibility
+
 ✅ Sound effects & responsive UI
 
 ---
@@ -119,9 +124,6 @@ This project was developed to:
 ---
 
 ## 👩‍💻 Developer
-
-**Beyza Karaalp**
-Final Year Software Engineering Student
 
 GitHub: [https://github.com/beyzkar](https://github.com/beyzkar)
 
