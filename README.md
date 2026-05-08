@@ -6,7 +6,7 @@ Players test their memory and speed by matching card pairs while competing for t
 
 ---
 
-## 🎮 Gameplay
+##  Gameplay
 
 * Flip cards to reveal symbols
 * Match pairs to clear the board
@@ -16,23 +16,23 @@ Players test their memory and speed by matching card pairs while competing for t
 
 ---
 
-## 🚀 Features
+##  Features
 
-✅ Smooth card flip animations   
+1. Smooth card flip animations   
 
-✅ Multiple difficulty levels
+2. Multiple difficulty levels
 
-✅ Real-time leaderboard system
+3. Real-time leaderboard system
 
-✅ Backend-driven game configuration
+4. Backend-driven game configuration
 
-✅ Mobile & Desktop compatibility
+5. Mobile & Desktop compatibility
 
-✅ Sound effects & responsive UI
+6. Sound effects & responsive UI
 
 ---
 
-## 🧠 Difficulty Levels
+##  Difficulty Levels
 
 | Level  | Grid | Challenge     |
 | ------ | ---- | ------------- |
@@ -42,23 +42,23 @@ Players test their memory and speed by matching card pairs while competing for t
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
-### 🎮 Game (Unity)
+###  Game (Unity)
 
 * Unity Engine (2D)
 * C#
 * Coroutine-based API communication
 * Responsive UI & animations
 
-### 🌐 Backend
+###  Backend
 
 * Node.js
 * Express.js
 * REST API
 * JSON-based game configuration
 
-### 📊 Data Handling
+###  Data Handling
 
 * Leaderboard API
 * Score submission system
@@ -66,7 +66,7 @@ Players test their memory and speed by matching card pairs while competing for t
 
 ---
 
-## 🔌 API Endpoints
+##  API Endpoints
 
 ### Get Game Configuration
 
@@ -94,15 +94,14 @@ GET /game/leaderboard?difficulty=easy
 
 ---
 
-## 📱 Platforms
+##  Platforms
 
 ✔️ PC
-✔️ Mac
-✔️ Android
+✔️ Mobile
 
 ---
 
-## 🎯 Project Purpose
+##  Project Purpose
 
 This project was developed to:
 
@@ -113,31 +112,31 @@ This project was developed to:
 
 ---
 
-## 🧩 Future Improvements
+##  Future Improvements
 
-* 🏆 Global online leaderboard
-* 🎨 New card themes & skins
-* 🔊 Enhanced sound & music system
-* 🌍 Multiplayer mode
-* ☁️ Cloud save support
+*  Global online leaderboard
+*  New card themes & skins
+*  Enhanced sound & music system
+*  Multiplayer mode
+*  Cloud save support
 
 ---
 
-## 👩‍💻 Developer
+##  Developer
 
 GitHub: [https://github.com/beyzkar](https://github.com/beyzkar)
 
 ---
 
-## 📥 Installation
+##  Installation
 
-### 1️⃣ Clone the repository
+### 1- Clone the repository
 
 ```bash
 git clone https://github.com/beyzkar/SparkleMatch.git
 ```
 
-### 2️⃣ Start the backend
+### 2- Start the backend
 
 ```bash
 cd server
@@ -145,7 +144,7 @@ npm install
 node server.js
 ```
 
-### 3️⃣ Open Unity project
+### 3- Open Unity project
 
 Open the project folder in Unity Hub and press ▶ Play.
 
